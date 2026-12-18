@@ -1,4 +1,14 @@
-# Bitcoin Toolbox — Auto Detection & HD Scanner
+<h1 align="center">
+  <img src="docs/readme/banner.png" width="100%" alt="Bitcoin Toolbox — Auto Detection &amp; HD Scanner · DGKN@Labs">
+</h1>
+
+<p align="center">
+  <a href="index.html"><img src="docs/readme/language.svg" alt="JavaScript"></a>
+  <a href="index.html"><img src="docs/readme/browser.svg" alt="Browser"></a>
+  <a href="LICENSE"><img src="docs/readme/license.svg" alt="MIT"></a>
+</p>
+
+<p align="center"><a href="index.html">Source code</a> · <a href=".github/workflows/codeql.yml">CodeQL</a> · <a href="LICENSE">License</a></p>
 
 A simple **client-side Bitcoin toolbox** for address balance checking and HD wallet scanning.  
 Built using JavaScript, `bitcoinjs-lib`, and the [Blockstream API](https://blockstream.info/api/).
