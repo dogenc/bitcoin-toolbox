@@ -8,6 +8,8 @@
   <a href="LICENSE"><img src="docs/readme/license.svg" alt="MIT"></a>
 </p>
 
+<p align="center"><a href="index.html">Source code</a> · <a href=".github/workflows/codeql.yml">CodeQL</a> · <a href="LICENSE">License</a></p>
+
 A simple **client-side Bitcoin toolbox** for address balance checking and HD wallet scanning.  
 Built using JavaScript, `bitcoinjs-lib`, and the [Blockstream API](https://blockstream.info/api/).
 
